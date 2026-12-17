@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="panel">
+        <h1>CSUN Map Quiz</h1>
+        <p>Double click the map where you think each location is.</p>
+        <p>
+          Time: <span id="time">0</span>s | Best:
+          <span id="best">none yet</span>
+        </p>
+        <ol id="log"></ol>
+        <h2 id="score"></h2>
+        <button id="restart" type="button">Play again</button>
+      </section>
+      <div id="map"></div>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBGDV1gEGzAySWIju55epeOkY_5lbjo9jE&callback=initMap"
+      async
+      defer
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+/* Page layout: quiz panel on the left, map on the right */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Georgia, serif;
+  background: #f3f0e6;
+  color: #222;
+}
+main {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+#panel {
+  width: 320px;
+}
+h1 {
+  color: #b00d23;
+}
+
+/* Fixed size so every player sees the same area */
+#map {
+  width: 850px;
+  height: 750px;
+  flex-shrink: 0;
+}
+
+/* Question and answer lines */
+#log {
+  padding-left: 0;
+  list-style: none;
+}
+.question {
+  background: #222;
+  color: #fff;
+  padding: 6px;
+}
+.correct {
+  color: #1b7a2f;
+  padding: 6px;
+}
+.wrong {
+  color: #b00d23;
+  padding: 6px;
+}
+button {
+  font: inherit;
+  padding: 8px 16px;
+  cursor: pointer;
+}
