@@ -1,50 +1,166 @@
-/* Page layout: quiz panel on the left, map on the right */
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  padding: 20px;
-  font-family: Georgia, serif;
-  background: #f3f0e6;
+  padding: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
   color: #222;
+  min-height: 100vh;
 }
+
 main {
   display: flex;
-  gap: 20px;
+  gap: 24px;
   justify-content: center;
+  align-items: flex-start;
+  max-width: 1250px;
+  margin: 0 auto;
 }
+
+/* Main quiz panel */
 #panel {
-  width: 320px;
-}
-h1 {
-  color: #b00d23;
-}
-
-/* Fixed size so every player sees the same area */
-#map {
-  width: 850px;
-  height: 750px;
+  width: 330px;
   flex-shrink: 0;
+  background: #fff;
+  padding: 26px 22px;
+  border: 1px solid #d0d0d0;
+  border-top: 5px solid #c41230;
 }
 
-/* Question and answer lines */
-#log {
-  padding-left: 0;
-  list-style: none;
+h1 {
+  color: #c41230;
+  font-size: 28px;
+  margin: 0 0 12px;
+  letter-spacing: -0.6px;
+  font-weight: 700;
 }
+
+#panel > p:first-of-type {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+/* Timer and high score */
+#panel > p:nth-of-type(2) {
+  background: #f1f1f1;
+  border-left: 3px solid #c41230;
+  padding: 12px;
+  margin: 0;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+#time,
+#best {
+  color: #c41230;
+  font-weight: 700;
+}
+
+/* Question and answer history */
+#log {
+  padding: 0;
+  list-style: none;
+  margin: 22px 0;
+}
+
+#log li {
+  padding: 11px 12px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
 .question {
   background: #222;
   color: #fff;
-  padding: 6px;
+  border-left: 4px solid #c41230;
+  font-weight: 700;
 }
+
 .correct {
-  color: #1b7a2f;
-  padding: 6px;
+  background: #eaf3ec;
+  color: #176b35;
+  border-left: 4px solid #278344;
 }
+
 .wrong {
-  color: #b00d23;
-  padding: 6px;
+  background: #f8e9eb;
+  color: #a51b2c;
+  border-left: 4px solid #c41230;
 }
+
+/* Final score */
+#score {
+  color: #c41230;
+  font-size: 21px;
+  margin: 20px 0;
+  padding-top: 14px;
+  border-top: 1px solid #ddd;
+}
+
+/* Restart button */
 button {
-  font: inherit;
-  padding: 8px 16px;
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  background: #c41230;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
   cursor: pointer;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #970d24;
+}
+
+button:active {
+  background: #780b1d;
+}
+
+/* Map */
+#map {
+  width: 750px;
+  height: 700px;
+  flex-shrink: 0;
+  border: 1px solid #bbb;
+}
+
+/* Responsive layout */
+@media (max-width: 1150px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #panel {
+    width: min(100%, 750px);
+  }
+
+  #map {
+    width: min(100%, 750px);
+    height: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 14px;
+  }
+
+  #panel {
+    padding: 22px 18px;
+  }
+
+  #map {
+    height: 500px;
+  }
 }
