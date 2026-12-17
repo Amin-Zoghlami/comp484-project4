@@ -129,7 +129,7 @@ button:active {
 /* Map */
 #map {
   width: 750px;
-  height: 700px;
+  height: 800px;
   flex-shrink: 0;
   border: 1px solid #bbb;
 }
@@ -147,7 +147,7 @@ button:active {
 
   #map {
     width: min(100%, 750px);
-    height: 600px;
+    height: 775px;
   }
 }
 
@@ -161,6 +161,6 @@ button:active {
   }
 
   #map {
-    height: 500px;
+    height: 700px;
   }
 }

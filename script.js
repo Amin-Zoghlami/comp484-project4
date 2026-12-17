@@ -1,13 +1,12 @@
 // Each location is an object: a name and the rectangle that counts as correct.
-// Bounds are approximate, so check them against the CSUN map.
 const locations = [
   {
-    name: "Bayramian Hall",
+    name: "the CSUN University Library",
     bounds: {
-      north: 34.2408,
-      south: 34.2397,
-      east: -118.53,
-      west: -118.5317,
+      north: 34.2405,
+      south: 34.2392,
+      east: -118.5285,
+      west: -118.5302,
     },
   },
   {
@@ -16,34 +15,34 @@ const locations = [
       north: 34.2423,
       south: 34.2409,
       east: -118.5277,
-      west: -118.52996,
+      west: -118.5296,
     },
   },
   {
-    name: "Manzanita Hall",
+    name: "the Student Recreation Center",
     bounds: {
-      north: 34.2379,
-      south: 34.2368,
-      east: -118.5294,
-      west: -118.5308,
+      north: 34.2408,
+      south: 34.2392,
+      east: -118.5245,
+      west: -118.5253,
     },
   },
   {
-    name: "Citrus Hall",
+    name: "Monterey Hall",
     bounds: {
-      north: 34.2392,
-      south: 34.2388,
-      east: -118.5275,
-      west: -118.5287,
+      north: 34.2371,
+      south: 34.2364,
+      east: -118.5233,
+      west: -118.5246,
     },
   },
   {
-    name: "Physical Plant Management / Corp Yard",
+    name: "the Physical Plant Management / Corp Yard",
     bounds: {
-      north: 34.2435,
+      north: 34.2446,
       south: 34.2428,
       east: -118.5303,
-      west: -118.5309,
+      west: -118.5317,
     },
   },
 ];
@@ -64,8 +63,8 @@ let shapes = [];
 // Called by the Google Maps script once it loads
 function initMap() {
   map = new google.maps.Map(document.getElementById("map"), {
-    center: { lat: 34.24, lng: -118.529 },
-    zoom: 16.65,
+    center: { lat: 34.24, lng: -118.5285 },
+    zoom: 16.55,
     // Turn off all panning and zooming
     disableDefaultUI: true,
     disableDoubleClickZoom: true,
